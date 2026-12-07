@@ -3,9 +3,6 @@
 **NeuroScan AI** is an AI-powered educational web application that classifies brain MRI images into four categories: **Glioma, Meningioma, No Tumor, and Pituitary Tumor**.
 
 Built using **PyTorch, Starlette, and JavaScript**, the application combines a deep learning image classification model with a browser-based interface to provide real-time predictions, class probabilities, and model evaluation metrics.
-
-> ⚠️ **Disclaimer:** This project is developed strictly for educational and research demonstration purposes. It is not a medical device and must not be used for clinical diagnosis, treatment, or patient-related medical decisions.
-
 ---
 
 ## ✨ Features
@@ -245,15 +242,3 @@ Before redistributing dataset images, verify the current dataset license and usa
 This project is intended to demonstrate the practical application of deep learning, transfer learning, image preprocessing, and API development.
 
 ---
-
-## 👨‍💻 Author
-
-**Aditya Macharla**
-
-Computer Science and Engineering Student
-
-Interested in Artificial Intelligence, Machine Learning, and Software Development.
-
----
-
-⭐ If you find this project interesting, consider giving the repository a star!
